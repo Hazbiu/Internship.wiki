@@ -20,6 +20,6 @@ https://moodle-thu.de/pluginfile.php/217931/mod_resource/content/3/02%20Ubuntu%2
 ```bash
 source /opt/ros/jazzy/setup.bash
 source ~/bookros2_ws/install/setup.bash
-ros2 launch br2_navigation tiago_navigation.launch.py use_sim_time:=true                         #To synchronize the time use_sim_time:=true
+ros2 launch br2_navigation tiago_navigation.launch.py use_sim_time:=true       #To synchronize the time use_sim_time:=true
 
 ```
