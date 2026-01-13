@@ -12,6 +12,9 @@ ros2 launch br2_tiago sim.launch.py
 ```
 
 
+https://moodle-thu.de/pluginfile.php/217931/mod_resource/content/3/02%20Ubuntu%2024.04%20LTS%20ROS2%20Jazzy%20Jalisco%20-%20Nav2.pdf
+
+
 ### Terminal 2 — Start Navigation (Nav2)
 
 ```bash
