@@ -1,4 +1,4 @@
-## Terminal 1 — Start the robot in Gazebo
+### Terminal 1 — Start the robot in Gazebo
 
 ```bash
 source /opt/ros/jazzy/setup.bash
@@ -7,7 +7,7 @@ ros2 launch br2_tiago sim.launch.py
 ```
 
 
-## Terminal 2 — Start Navigation (Nav2)
+### Terminal 2 — Start Navigation (Nav2)
 
 ```bash
 source /opt/ros/jazzy/setup.bash
