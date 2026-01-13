@@ -1,3 +1,8 @@
+Using this
+
+https://moodle-thu.de/pluginfile.php/217920/mod_resource/content/6/01%20Ubuntu%2024.04%20LTS%20ROS2%20Jazzy-Jalisco.pdf
+
+
 ### Terminal 1 — Start the robot in Gazebo
 
 ```bash
