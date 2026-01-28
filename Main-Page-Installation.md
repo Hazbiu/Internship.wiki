@@ -1,0 +1,3 @@
+- [Main-Page](Main-Page)
+  - [Installation](Main-Page-Installation)   <!-- or Main-Page/Installation if you managed to create it -->
+  - [Usage](Main-Page-Usage)
