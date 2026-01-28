@@ -1,0 +1,1 @@
+My learnings regarding the Isaac Sim Platform
