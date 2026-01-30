@@ -16,6 +16,6 @@ See list of executables from turtlesim packages:
 Where is turtlesim?
  ```bash
   cd /opt/ros/jazzy/
-  code.
+  code .
   Ctrl+P, turtlesim
  ```
