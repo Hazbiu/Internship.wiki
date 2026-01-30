@@ -19,3 +19,6 @@ Where is turtlesim?
   code .
   Ctrl+P, turtlesim
  ```
+
+
+<img width="1867" height="673" alt="image" src="https://github.com/user-attachments/assets/6bf7333e-2e17-499b-abbf-53ee125c75f6" />
