@@ -27,6 +27,8 @@ ros2 run nav2_amcl amcl \
 ```
 
 ## Terminal-4
+```bash
 ros2 lifecycle set /amcl configure
 ros2 lifecycle set /amcl activate
+```
 
