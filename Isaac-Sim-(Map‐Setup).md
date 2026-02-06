@@ -13,6 +13,7 @@ ros2 run nav2_map_server map_server \
 ```bash
 ros2 lifecycle set /map_server configure
 ros2 lifecycle set /map_server activate
+```
 
 # Robot Position
 ## Terminal-3
