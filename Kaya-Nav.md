@@ -4,16 +4,11 @@
   source /opt/ros/jazzy/setup.bash
   ```
 
-**Go to your workspace**
+**Go to your workspace and clean its properly**
 
   ```bash
   cd ~/ros2_ws
-  ```
-
-**Build**
-
-  ```bash
-  colcon build --symlink-install
+  rm -rf build install log
   ```
 
 **Source workspace**
