@@ -22,5 +22,11 @@
 **Start Nav2 for Kaya**
 
   ```bash
+  ros2 launch kaya_navigation kaya_navigation.launch.py
+  ```
+
+**Start RViz for Kaya**
+
+  ```bash
   ros2 launch nav2_bringup rviz_launch.py
   ```
