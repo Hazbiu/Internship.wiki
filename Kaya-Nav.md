@@ -30,3 +30,8 @@
   ```bash
   ros2 launch nav2_bringup rviz_launch.py
   ```
+
+
+  ```bash
+ros2 run tf2_ros static_transform_publisher 0 0 0 0 0 0 map odom
+  ```
